@@ -2,32 +2,9 @@ package main
 
 import (
 	"encoding/json"
-	"fmt"
 	"math/rand"
 	"os"
 )
-
-type Accounts struct {
-	Account_Id int
-	Balance    int
-}
-
-type Transactions struct {
-	Transaction_Id int
-	Sender         int
-	Reciever       int
-	PaymentSize    int
-}
-
-func main() {
-	accounts := accountGen(5)
-	fmt.Println(accounts)
-	transactions := transactionGen(10, len(accounts))
-	fmt.Println(transactions)
-
-	fileGen(transactions, "demo.json")
-	fmt.Println(fileRead("demo.json"))
-}
 
 func accountGen(amount int) []Accounts {
 	accounts := make([]Accounts, 0)
@@ -62,15 +39,4 @@ func fileGen(transactions []Transactions, filename string) {
 		panic(err)
 	}
 	os.WriteFile(filename, data, 0644)
-}
-
-func fileRead(filename string) []Transactions {
-	data, err := os.ReadFile(filename)
-	if err != nil {
-		panic(err)
-	}
-	transactions := make([]Transactions, 0)
-	err = json.Unmarshal(data, &transactions)
-
-	return transactions
 }
