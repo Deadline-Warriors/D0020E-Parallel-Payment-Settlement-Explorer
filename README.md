@@ -1,3 +1,20 @@
+# Parallel Payment Settlement Simulator
+
+## Product goal
+
+## Links
+- [Activity Log](docs/activitylog.md)
+- [Backlog](https://github.com/orgs/Deadline-Warriors/projects/2/views/1)
+- [Progress board](https://github.com/orgs/Deadline-Warriors/projects/2/views/2)
+- [Roadmap](https://github.com/orgs/Deadline-Warriors/projects/2/views/3)
+
+## System architecture
+1. **Batch generator:** Produces batches of payments and accounts with starting balances, and ordered transactions from a given seed and configuration.
+2. **Dependency analyzer:** Scans the batch for conflicts and dependencies accross payments and accounts and builds a Directed Acyclic Graph (DAG) of the settlement order.
+3. **Simulation engine:** Executes the batch of payments according to the ordere defined by the graph and gives out the job to a worker pool for parallel settlement. Also does a baseline sequential settlement for comparison.
+4. **Dashboard:** Controls batch generation and worker count, and visualized execution metrics and results.
+
+Add diagram here
 
 ## Definition of Done (DoD)
 
