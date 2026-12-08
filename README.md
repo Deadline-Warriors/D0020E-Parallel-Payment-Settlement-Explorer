@@ -14,7 +14,8 @@
 3. **Simulation engine:** Executes the batch of payments according to the ordere defined by the graph and gives out the job to a worker pool for parallel settlement. Also does a baseline sequential settlement for comparison.
 4. **Dashboard:** Controls batch generation and worker count, and visualized execution metrics and results.
 
-Add diagram here
+### System diagram
+![System Architecture Diagram](./docs/system_architecture.png)
 
 ## Definition of Done (DoD)
 
