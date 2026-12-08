@@ -1,6 +1,7 @@
 # Parallel Payment Settlement Simulator
 
 ## Product goal
+A payment settlement simulator and benchmarking dashboard that lets users test how parallelizing conflict-free payments improves the overall throughput and execution speed compared to sequential processing.
 
 ## Links
 - [Activity Log](docs/activitylog.md)
