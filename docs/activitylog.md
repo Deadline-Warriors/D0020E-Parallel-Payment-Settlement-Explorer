@@ -1,5 +1,35 @@
 # Aktivitetslogg – Parallel-Payment-Settlement-Explorer, projektgrupp 4
 
+# Vecka 50 (9 December 2026)
+
+**Skrivare denna vecka:** Lukas Granberg  
+**Sprint:** 0  
+
+---
+
+### 1. Veckans mål
+* Göra klart allting inför seminarium.
+* Skriva demo kod
+
+### 2. Gjort
+* Skrivit klart en demo version av våran dependency analys
+* Hållt seminarium
+* Pratat med PO som har godkänt allt till steget vi är nu
+
+### 3. Beslut
+* Beslutat om upplägg på presentation
+
+### 4. Hinder och problem
+* Inga denna vecka
+
+### 5. Vad vi ändrar till nästa vecka
+* Inget
+
+### 6. AI-användning
+* Använt en del för att skapa designen för presentationen.
+
+### 7. Plan och utfall *(frivilligt, för gruppens planering)*
+* Börja med rapporten
 
 # Vecka 49 (4 December 2026)
 
